@@ -1,4 +1,5 @@
-import { Composition } from "remotion";
+import { Composition, staticFile } from "remotion";
+import { getAudioDurationInSeconds } from "@remotion/media-utils";
 import {
   COMP_NAME,
   defaultMyCompProps,
@@ -9,6 +10,8 @@ import {
 } from "../../types/constants";
 import { Main } from "./MyComp/Main";
 import { NextLogo } from "./MyComp/NextLogo";
+import { TelegramVideo } from "./TelegramVideo/Main";
+import { TELEGRAM_DURATION_IN_FRAMES, TELEGRAM_FPS, TELEGRAM_HEIGHT, TELEGRAM_WIDTH } from "./TelegramVideo/constants";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -31,6 +34,28 @@ export const RemotionRoot: React.FC = () => {
         height={140}
         defaultProps={{
           outProgress: 0,
+        }}
+      />
+      <Composition
+        id="TelegramVideo"
+        component={TelegramVideo}
+        durationInFrames={TELEGRAM_DURATION_IN_FRAMES}
+        fps={TELEGRAM_FPS}
+        width={TELEGRAM_WIDTH}
+        height={TELEGRAM_HEIGHT}
+        calculateMetadata={async () => {
+          try {
+            const duration = await getAudioDurationInSeconds(staticFile("bg-music.mp3"));
+            const frames = Math.ceil(duration * TELEGRAM_FPS);
+            return {
+              durationInFrames: frames,
+            };
+          } catch (err) {
+            console.log("Audio load error, using default frames:", err);
+            return {
+              durationInFrames: TELEGRAM_DURATION_IN_FRAMES,
+            };
+          }
         }}
       />
     </>
