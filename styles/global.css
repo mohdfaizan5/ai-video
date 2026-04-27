@@ -1,5 +1,136 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;900&display=swap');
 @import "tailwindcss";
+
+/* CabinetGrotesk Font Family */
+@font-face {
+  font-family: 'CabinetGrotesk';
+  src: url('../public/fonts/CabinetGrotesk/CabinetGrotesk-Thin.woff2') format('woff2'),
+       url('../public/fonts/CabinetGrotesk/CabinetGrotesk-Thin.woff') format('woff'),
+       url('../public/fonts/CabinetGrotesk/CabinetGrotesk-Thin.ttf') format('truetype');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'CabinetGrotesk';
+  src: url('../public/fonts/CabinetGrotesk/CabinetGrotesk-Extralight.woff2') format('woff2'),
+       url('../public/fonts/CabinetGrotesk/CabinetGrotesk-Extralight.woff') format('woff'),
+       url('../public/fonts/CabinetGrotesk/CabinetGrotesk-Extralight.ttf') format('truetype');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'CabinetGrotesk';
+  src: url('../public/fonts/CabinetGrotesk/CabinetGrotesk-Light.woff2') format('woff2'),
+       url('../public/fonts/CabinetGrotesk/CabinetGrotesk-Light.woff') format('woff'),
+       url('../public/fonts/CabinetGrotesk/CabinetGrotesk-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'CabinetGrotesk';
+  src: url('../public/fonts/CabinetGrotesk/CabinetGrotesk-Regular.woff2') format('woff2'),
+       url('../public/fonts/CabinetGrotesk/CabinetGrotesk-Regular.woff') format('woff'),
+       url('../public/fonts/CabinetGrotesk/CabinetGrotesk-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'CabinetGrotesk';
+  src: url('../public/fonts/CabinetGrotesk/CabinetGrotesk-Medium.woff2') format('woff2'),
+       url('../public/fonts/CabinetGrotesk/CabinetGrotesk-Medium.woff') format('woff'),
+       url('../public/fonts/CabinetGrotesk/CabinetGrotesk-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'CabinetGrotesk';
+  src: url('../public/fonts/CabinetGrotesk/CabinetGrotesk-Bold.woff2') format('woff2'),
+       url('../public/fonts/CabinetGrotesk/CabinetGrotesk-Bold.woff') format('woff'),
+       url('../public/fonts/CabinetGrotesk/CabinetGrotesk-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'CabinetGrotesk';
+  src: url('../public/fonts/CabinetGrotesk/CabinetGrotesk-Extrabold.woff2') format('woff2'),
+       url('../public/fonts/CabinetGrotesk/CabinetGrotesk-Extrabold.woff') format('woff'),
+       url('../public/fonts/CabinetGrotesk/CabinetGrotesk-Extrabold.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'CabinetGrotesk';
+  src: url('../public/fonts/CabinetGrotesk/CabinetGrotesk-Black.woff2') format('woff2'),
+       url('../public/fonts/CabinetGrotesk/CabinetGrotesk-Black.woff') format('woff'),
+       url('../public/fonts/CabinetGrotesk/CabinetGrotesk-Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Satoshi Font Family */
+@font-face {
+  font-family: 'Satoshi';
+  src: url('../public/fonts/Satoshi/Satoshi-Light.woff2') format('woff2'),
+       url('../public/fonts/Satoshi/Satoshi-Light.woff') format('woff'),
+       url('../public/fonts/Satoshi/Satoshi-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Satoshi';
+  src: url('../public/fonts/Satoshi/Satoshi-Regular.woff2') format('woff2'),
+       url('../public/fonts/Satoshi/Satoshi-Regular.woff') format('woff'),
+       url('../public/fonts/Satoshi/Satoshi-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Satoshi';
+  src: url('../public/fonts/Satoshi/Satoshi-Medium.woff2') format('woff2'),
+       url('../public/fonts/Satoshi/Satoshi-Medium.woff') format('woff'),
+       url('../public/fonts/Satoshi/Satoshi-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Satoshi';
+  src: url('../public/fonts/Satoshi/Satoshi-Bold.woff2') format('woff2'),
+       url('../public/fonts/Satoshi/Satoshi-Bold.woff') format('woff'),
+       url('../public/fonts/Satoshi/Satoshi-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Satoshi';
+  src: url('../public/fonts/Satoshi/Satoshi-Black.woff2') format('woff2'),
+       url('../public/fonts/Satoshi/Satoshi-Black.woff') format('woff'),
+       url('../public/fonts/Satoshi/Satoshi-Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
 
 :root {
   --background: #fff;
@@ -19,6 +150,10 @@
   --geist-error: #e00;
 
   --subtitle: #666;
+
+  /* Custom font variables */
+  --font-display: 'CabinetGrotesk', sans-serif;
+  --font-body: 'Satoshi', sans-serif;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -50,6 +185,8 @@
   --spacing-geist-quarter: var(--geist-quarter-pad);
   --radius-geist: var(--geist-border-radius);
   --font-geist: var(--geist-font);
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
   --animate-spinner: spinner 1.2s linear infinite;
 
   @keyframes spinner {

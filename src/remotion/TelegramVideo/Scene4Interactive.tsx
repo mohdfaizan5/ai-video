@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Img } from "remotion";
+import { AbsoluteFill, Img, staticFile } from "remotion";
 import { TELEGRAM_COLORS } from "./constants";
 import { Marquee } from "../../components/magicui/marquee";
 
@@ -8,37 +8,37 @@ const reviews = [
     name: "Alex",
     username: "@alex",
     body: "The @meeting_bot completely handles our daily standups now. Crazy fast.",
-    img: "https://i.pravatar.cc/150?u=a042581f4e29026024d",
+    img: staticFile("pravatars/alex.jpg"),
   },
   {
     name: "Sarah",
     username: "@sarah",
     body: "Auto-translations inside groups with /translate. Absolute game changer.",
-    img: "https://i.pravatar.cc/150?u=a042581f4e29026704d",
+    img: staticFile("pravatars/sarah.jpg"),
   },
   {
     name: "Mike Director",
     username: "@mike_dir",
     body: "I connected our CRM to @sales_tracker. The team closes deals 3x faster.",
-    img: "https://i.pravatar.cc/150?u=a04258114e29026702d",
+    img: staticFile("pravatars/mike.jpg"),
   },
   {
     name: "Elena",
     username: "@elenarx",
     body: "Just tried /summarize on a 3 hour long podcast link. Pure magic.",
-    img: "https://i.pravatar.cc/150?u=a048581f4e29026701d",
+    img: staticFile("pravatars/elena.jpg"),
   },
   {
     name: "Jenny",
     username: "@jenny",
     body: "Payment bot integration is so seamless for our community subscriptions.",
-    img: "https://i.pravatar.cc/150?u=a042581f4e29026704b",
+    img: staticFile("pravatars/jenny.jpg"),
   },
   {
     name: "David",
     username: "@david_ux",
     body: "Used to hate booking meetings. Now I just ping the bot and it's done.",
-    img: "https://i.pravatar.cc/150?u=a04258a2462d826712d",
+    img: staticFile("pravatars/david.jpg"),
   },
 ];
 
